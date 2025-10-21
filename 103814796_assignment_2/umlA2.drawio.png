@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Edg/128.0.0.0" version="24.7.12">
+  <diagram name="Page-1" id="c4acf3e9-155e-7222-9cf6-157b1a14988f">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="1364" as="sourcePoint" />
+            <mxPoint x="305" y="1388" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5d2195bd80daf111-18" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;abstract&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;dayTours&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- tourID: static int&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- Type: String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- capacity: int&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- name: String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- adultPrice: int&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- childPrice: int&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;- tickets: List&amp;lt;Tickets&amp;gt;&lt;/font&gt;&lt;/li&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;+ dayTours(String name, int adultPrice, int childPrice)&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;+ getTourID(): int&lt;/li&gt;&lt;li&gt;+ getType(): String&lt;/li&gt;&lt;li&gt;+ getCapacity(): int&lt;/li&gt;&lt;li&gt;+ getName(): String&lt;/li&gt;&lt;li&gt;+ getAdultPrice(): int&lt;/li&gt;&lt;li&gt;+ getChildPrice(): int&lt;/li&gt;&lt;li&gt;+ getTickets(): List&amp;lt;Tickets&amp;gt;&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;+ setType(type: String): void&lt;/li&gt;&lt;li&gt;+ setTourID(id: int): void&lt;/li&gt;&lt;li&gt;+ setCapacity(capacity: int): void&lt;/li&gt;&lt;li&gt;+ setName(name: String): void&lt;/li&gt;&lt;li&gt;+ setAdultPrice(price: int): void&lt;/li&gt;&lt;li&gt;+ setChildPrice(price: int): void&lt;/li&gt;&lt;li&gt;+ setTickets(tickets: List&amp;lt;Tickets&amp;gt;): void&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;+ checkAvailability(adultTickets: int, childTickets: int): boolean&lt;/li&gt;&lt;li&gt;+ addTickets(ticket: Tickets, adultTickets: int, childTickets: int)&lt;/li&gt;&lt;li&gt;+ requiresInsurance(): boolean&lt;/li&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="240" y="290" width="390" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="5d2195bd80daf111-19" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CityTour&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- duration: int&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ CityTour(String name, int duration, int adultPrice, int childPrice)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ getDuration(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ setDuration(int duration): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ requiresInsurance(): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="860" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Hc5P3GxVg0zz_jhJ6iM4-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="5d2195bd80daf111-18" target="5d2195bd80daf111-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-1" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Attractions&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- meal: String&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ Attractions(String name, String meal, int adultPrice, int childPrice)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ getMeal(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ setMeal(String meal): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ requiresInsurance(): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="425" y="860" width="375" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-2" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Queensland&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- days: int&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ Queensland(String name, int days, String meal, int adultPrice, int childPrice)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ getDays(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ setDays(int days): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ requiresInsurance(): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="10" y="1030" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-4" target="I5dAthnG5-9ZoC3NTTM1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-4" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;International&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- days: int&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ International(String name, int days, String meal, int adultPrice, int childPrice)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ getDays(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ setDays(int days): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ requiresInsurance(): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="440" y="1030" width="430" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-5" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Tickets&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;- tourID: int&lt;/li&gt;&lt;li&gt;- adultTickets: int&lt;/li&gt;&lt;li&gt;- childTickets: int&lt;/li&gt;&lt;li&gt;- ticketId: int&lt;/li&gt;&lt;li&gt;- status: boolean&lt;/li&gt;&lt;li&gt;- discount: int&lt;/li&gt;&lt;li&gt;- location: String&lt;/li&gt;&lt;li&gt;- total: double&lt;/li&gt;&lt;li&gt;- serviceFee: double&lt;/li&gt;&lt;li&gt;- salespersonName: String&lt;/li&gt;&lt;li&gt;&lt;/li&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;+ Tickets(int tourID, int adultTickets, int childTickets, dayTours tour, String salespersonName)&lt;/li&gt;&lt;li&gt;+ getTourId(): int&lt;/li&gt;&lt;li&gt;+ getTicketId(): int&lt;/li&gt;&lt;li&gt;+ getAdultTickets(): int&lt;/li&gt;&lt;li&gt;+ getChildTickets(): int&lt;/li&gt;&lt;li&gt;+ getStatus(): boolean&lt;/li&gt;&lt;li&gt;+ getDiscount(): int&lt;/li&gt;&lt;li&gt;+ getLocation(): String&lt;/li&gt;&lt;li&gt;+ getSalespersonName(): String&lt;/li&gt;&lt;li&gt;+ getTotal(): double&lt;/li&gt;&lt;li&gt;+ getServiceFee(): double&lt;/li&gt;&lt;li&gt;+ getTour(): dayTours&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;+ setTicketId(newId: int): void&lt;/li&gt;&lt;li&gt;+ setDiscount(newDiscount: int): void&lt;/li&gt;&lt;li&gt;+ setTotal(newTotal: double): void&lt;/li&gt;&lt;li&gt;+ addTotal(addition: double): void&lt;/li&gt;&lt;li&gt;+ setStatus(newStatus: boolean): void&lt;/li&gt;&lt;li&gt;+ setServiceFee(newServiceFee: double): void&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;+ discount(): void&lt;/li&gt;&lt;li&gt;+ addService(serviceFee: double): void&lt;/li&gt;&lt;li&gt;+ checkInsurance(tour: dayTours, numberOfGuests: int, scanner: Scanner): void&lt;/li&gt;&lt;li&gt;+ totalPrice(): void&lt;/li&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="895" y="490" width="550" height="590" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-6" target="I5dAthnG5-9ZoC3NTTM1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-6" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FlightTickets&amp;nbsp;&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;- customerName: List&amp;lt;String&amp;gt;&lt;/li&gt;&lt;li&gt;- contactNumber: List&amp;lt;String&amp;gt;&lt;/li&gt;&lt;li&gt;- price: double&lt;/li&gt;&lt;li&gt;- boarding: String&lt;/li&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ addCustomerDetails(name: String, number: String): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ setBoarding(newBoarding: String): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ applyInsurance(numberOfGuests: int, scanner: Scanner): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="972.5" y="1150" width="395" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-7" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Customers&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;- customerId: int&lt;/span&gt;&lt;/li&gt;&lt;li&gt;- tickets: List&amp;lt;Tickets&amp;gt;&lt;/li&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;span style=&quot;background-color: initial; font-family: monospace;&quot;&gt;+ Customers(List&amp;lt;Tickets&amp;gt; tickets)&lt;/span&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getCustomerId(): int&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getTickets(): List&amp;lt;Tickets&amp;gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ setCustomerCounter(newCustomerCounter: int): void&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ toString(): String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="780" y="240" width="375" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.481;entryY=1.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-1" target="5d2195bd80daf111-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.442;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-2" target="I5dAthnG5-9ZoC3NTTM1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.465;entryY=1.004;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="5d2195bd80daf111-19" target="5d2195bd80daf111-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-23" value="" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1.011;entryY=0.274;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-5" target="5d2195bd80daf111-18">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="710" y="780" as="sourcePoint" />
+            <mxPoint x="870" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-24" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-5" target="I5dAthnG5-9ZoC3NTTM1-7">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="840" y="700" as="sourcePoint" />
+            <mxPoint x="1000" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-30" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-6" target="I5dAthnG5-9ZoC3NTTM1-33">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="650" y="1010" as="sourcePoint" />
+            <mxPoint x="740" y="1270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-33" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-family: Verdana; font-size: 10px;&quot;&gt;«interface»&lt;/span&gt;&lt;br style=&quot;font-family: Verdana; font-size: 10px;&quot;&gt;&lt;b style=&quot;font-family: Verdana; font-size: 10px;&quot;&gt;applyInsurance&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;+ applyInsurance(numberOfGuests: int, scanner: Scanner): boolean&lt;br&gt;&lt;/li&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="455" y="1200" width="395" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-34" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Customers&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;- name: String&lt;/li&gt;&lt;li&gt;- username: String&lt;/li&gt;&lt;li&gt;- password: String&lt;/li&gt;&lt;li&gt;- role: String&lt;/li&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ User(String name, String username, String password, String role)&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getName(): String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getUsername(): String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getPassword(): String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ getRole(): String&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ checkPassword(inputPassword: String): boolean&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;monospace&quot;&gt;+ toString(): String&lt;/font&gt;&lt;/li&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="1220" y="150" width="470" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-35" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="640" y="400" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-36" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="400" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-37" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;*&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="460" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-41" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;*&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="460" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-43" target="I5dAthnG5-9ZoC3NTTM1-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-43" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InsuranceRequiredException&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;li&gt;+ InsuranceRequiredException(String message)&lt;br&gt;&lt;/li&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="1440" y="1160" width="395" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-44" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Exception&lt;/b&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="1545" y="1100" width="185" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-47" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="I5dAthnG5-9ZoC3NTTM1-5" target="I5dAthnG5-9ZoC3NTTM1-43">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1170" y="1090" as="sourcePoint" />
+            <mxPoint x="1500" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I5dAthnG5-9ZoC3NTTM1-48" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" target="I5dAthnG5-9ZoC3NTTM1-33">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1180" y="1090" as="sourcePoint" />
+            <mxPoint x="1648" y="1170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
